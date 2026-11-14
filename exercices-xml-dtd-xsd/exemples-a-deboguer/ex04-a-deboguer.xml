@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bibliotheque [
+  <!ELEMENT bibliotheque (livre+)>
+  <!ELEMENT livre (titre, auteur, annee)>
+  <!ELEMENT titre (#PCDATA)>
+  <!ELEMENT auteur (#PCDATA)>
+  <!ELEMENT annee (#PCDATA)>
+  <!ATTLIST livre isbn ID #REQUIRED>
+]>
+<bibliotheque>
+  <livre isbn="L001">
+    <titre>Apprendre le XML</titre>
+    <auteur>Jean Dupont</auteur>
+    <annee>2024</annee>
+  </livre>
+  <livre>
+    <titre>Les bases de donnees</titre>
+    <auteur>Awa Diallo</auteur>
+    <annee>2023</annee>
+  </livre>
+  <livre isbn="L001">
+    <titre>Doublon</titre>
+    <auteur>John Smith</auteur>
+    <annee>2022</annee>
+  </livre>
+  <livre isbn="L004">
+    <auteur>Sans titre</auteur>
+    <titre>Ordre inverse</titre>
+    <annee>2021</annee>
+  </livre>
+</bibliotheque>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<universite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="../corriges/ex13-etudiants.xsd">
+  <etudiant matricule="2024-GI-011">
+    <nom>Mba</nom><prenom>Paul</prenom><sexe>M</sexe><niveau>L2</niveau><note>25.00</note>
+  </etudiant>
+</universite>

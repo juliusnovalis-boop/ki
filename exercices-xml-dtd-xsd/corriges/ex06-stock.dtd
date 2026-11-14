@@ -1,0 +1,7 @@
+<!ELEMENT stock (produit+)>
+<!ELEMENT produit (nom, prix, quantite)>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT prix (#PCDATA)>
+<!ELEMENT quantite (#PCDATA)>
+<!ATTLIST produit ref ID #REQUIRED>
+<!ATTLIST produit categorie CDATA #IMPLIED>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE clients [
+  <!ENTITY ville "Libreville">
+  <!ENTITY devise "FCFA">
+  <!ELEMENT clients (client+)>
+  <!ELEMENT client (nom, commande*)>
+  <!ELEMENT nom (#PCDATA)>
+  <!ELEMENT commande (produit, quantite)>
+  <!ELEMENT produit (#PCDATA)>
+  <!ELEMENT quantite (#PCDATA)>
+  <!ATTLIST client id ID #REQUIRED>
+  <!ATTLIST commande ref IDREF #REQUIRED>
+]>
+<clients>
+  <client id="C001">
+    <nom>Jean Nguema — &ville;</nom>
+    <commande ref="C001">
+      <produit>Ordinateur portable</produit>
+      <quantite>2</quantite>
+    </commande>
+  </client>
+  <client id="C002">
+    <nom>Awa Diallo — &ville;</nom>
+  </client>
+</clients>

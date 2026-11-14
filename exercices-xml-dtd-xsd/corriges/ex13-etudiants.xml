@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<universite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="ex13-etudiants.xsd">
+  <etudiant matricule="2024-GI-001">
+    <nom>Nguema</nom>
+    <prenom>Jean</prenom>
+    <sexe>M</sexe>
+    <niveau>L2</niveau>
+    <note>15.50</note>
+  </etudiant>
+  <etudiant matricule="2024-GI-002">
+    <nom>Diallo</nom>
+    <prenom>Awa</prenom>
+    <sexe>F</sexe>
+    <niveau>L2</niveau>
+  </etudiant>
+</universite>

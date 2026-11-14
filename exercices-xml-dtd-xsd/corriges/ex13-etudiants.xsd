@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="MatriculeType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{4}-[A-Z]{2}-[0-9]{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="NoteType">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="20"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SexeType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="M"/>
+      <xs:enumeration value="F"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="NiveauType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="L1"/>
+      <xs:enumeration value="L2"/>
+      <xs:enumeration value="L3"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="universite">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="etudiant" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="nom" type="xs:string"/>
+              <xs:element name="prenom" type="xs:string"/>
+              <xs:element name="sexe" type="SexeType"/>
+              <xs:element name="niveau" type="NiveauType"/>
+              <xs:element name="note" type="NoteType" minOccurs="0"/>
+            </xs:sequence>
+            <xs:attribute name="matricule" type="MatriculeType" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

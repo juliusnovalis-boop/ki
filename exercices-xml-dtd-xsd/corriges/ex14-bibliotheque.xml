@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bibliotheque xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="ex14-bibliotheque.xsd">
+  <livre isbn="978-2-01-123456-7" langue="fr">
+    <titre>Apprendre le XML</titre>
+    <auteur>Jean Dupont</auteur>
+    <annee>2024</annee>
+  </livre>
+  <livre isbn="978-2-01-765432-1">
+    <titre>Les bases de donnees</titre>
+    <auteur>Awa Diallo</auteur>
+    <annee>2023</annee>
+  </livre>
+</bibliotheque>

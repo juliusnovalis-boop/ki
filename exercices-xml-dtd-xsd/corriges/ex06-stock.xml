@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE stock SYSTEM "ex06-stock.dtd">
+<stock>
+  <produit ref="P010" categorie="informatique">
+    <nom>Ecran 24 pouces</nom>
+    <prix>95000</prix>
+    <quantite>30</quantite>
+  </produit>
+  <produit ref="P011">
+    <nom>Clavier USB</nom>
+    <prix>12000</prix>
+    <quantite>85</quantite>
+  </produit>
+</stock>

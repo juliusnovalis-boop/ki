@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bibliotheque xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="ex16-bibliotheque-complete.xsd">
+  <livre isbn="978-2-01-123456-7" langue="fr">
+    <titre>Apprendre le XML</titre>
+    <auteur>Jean Dupont</auteur>
+    <annee>2024</annee>
+    <prix>12000.00</prix>
+  </livre>
+  <livre isbn="978-0-13-110362-7" langue="en">
+    <titre>XML for Beginners</titre>
+    <auteur>John Smith</auteur>
+    <annee>2022</annee>
+  </livre>
+</bibliotheque>

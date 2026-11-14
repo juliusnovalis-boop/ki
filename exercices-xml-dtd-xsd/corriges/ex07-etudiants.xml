@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE universite SYSTEM "ex07-etudiants.dtd">
+<universite>
+  <etudiant matricule="E2024001" niveau="L2">
+    <nom>Nguema</nom>
+    <prenom>Jean</prenom>
+    <filiere>Genie informatique</filiere>
+  </etudiant>
+  <etudiant matricule="E2024002">
+    <nom>Diallo</nom>
+    <prenom>Awa</prenom>
+    <filiere>Genie informatique</filiere>
+  </etudiant>
+</universite>

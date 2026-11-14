@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<universite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="../corriges/ex13-etudiants.xsd">
+  <etudiant>
+    <nom>Mba</nom><prenom>Paul</prenom><sexe>F</sexe><niveau>L3</niveau>
+  </etudiant>
+</universite>

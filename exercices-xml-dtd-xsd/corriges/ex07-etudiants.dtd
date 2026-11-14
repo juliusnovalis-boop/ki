@@ -1,0 +1,7 @@
+<!ELEMENT universite (etudiant+)>
+<!ELEMENT etudiant (nom, prenom, filiere)>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT prenom (#PCDATA)>
+<!ELEMENT filiere (#PCDATA)>
+<!ATTLIST etudiant matricule ID #REQUIRED>
+<!ATTLIST etudiant niveau CDATA #IMPLIED>

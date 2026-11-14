@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="ex12-catalogue.xsd">
+  <produit ref="P001">
+    <nom>Ordinateur portable</nom>
+    <prix>450000.00</prix>
+    <stock>12</stock>
+  </produit>
+  <produit ref="P002">
+    <nom>Souris sans fil</nom>
+    <prix>8500.50</prix>
+    <stock>120</stock>
+  </produit>
+</catalogue>

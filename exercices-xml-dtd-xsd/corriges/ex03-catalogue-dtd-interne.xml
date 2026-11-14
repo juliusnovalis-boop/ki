@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogue [
+  <!ELEMENT catalogue (produit+)>
+  <!ELEMENT produit (nom, prix, stock)>
+  <!ELEMENT nom (#PCDATA)>
+  <!ELEMENT prix (#PCDATA)>
+  <!ELEMENT stock (#PCDATA)>
+  <!ATTLIST produit ref ID #REQUIRED>
+]>
+<catalogue>
+  <produit ref="P001">
+    <nom>Ordinateur portable</nom>
+    <prix>450000</prix>
+    <stock>12</stock>
+  </produit>
+  <produit ref="P002">
+    <nom>Souris sans fil</nom>
+    <prix>8500</prix>
+    <stock>120</stock>
+  </produit>
+</catalogue>
